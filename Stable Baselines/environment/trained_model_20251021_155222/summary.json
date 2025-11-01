@@ -1,0 +1,24 @@
+{
+    "timestamp": "20251021_155222",
+    "total_episodes": 5406,
+    "total_timesteps": 1000000,
+    "final_avg_reward": -359.6525573730469,
+    "best_test_reward": 182.5945281982422,
+    "env_params": {
+        "boundary_size": 500,
+        "capture_radius": 10,
+        "max_steps": 1000,
+        "dt": 0.1,
+        "max_accel": 500,
+        "max_velocity": 20,
+        "initial_max_velocity": 0,
+        "reward_catch": 1000,
+        "reward_target_reached": -1000,
+        "reward_pursuer_out": -10,
+        "reward_intruder_out": 0,
+        "reward_per_step": -0.1,
+        "reward_closer": 1,
+        "reward_further": -1,
+        "max_intruder_accel": 10
+    }
+}
